@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2EFE9"/>
+  <rect x="88" y="130" width="424" height="420" rx="6" fill="#4A3222" filter="drop-shadow(0 24px 36px rgba(20,20,19,0.22))"/>
+  <rect x="106" y="148" width="388" height="384" fill="#FAF8F5"/>
+  <!-- Three Collage Windows -->
+  <rect x="132" y="176" width="160" height="328" fill="#EFE8DC" stroke="#D8CEBC" stroke-width="2"/>
+  <circle cx="212" cy="284" r="36" fill="#B45309" fill-opacity="0.8"/>
+  <path d="M148 480 L212 370 L276 480 Z" fill="#2C2B29"/>
+  <rect x="308" y="176" width="160" height="156" fill="#E7F3EC" stroke="#D8CEBC" stroke-width="2"/>
+  <circle cx="388" cy="240" r="24" fill="#2D5A3C"/>
+  <rect x="308" y="348" width="160" height="156" fill="#FEF3C7" stroke="#D8CEBC" stroke-width="2"/>
+  <path d="M332 478 C350 420, 420 420, 444 478 Z" fill="#B45309"/>
+  <text x="300" y="620" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5C5A55">3-APERTURE WALNUT COLLAGE</text>
+</svg>

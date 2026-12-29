@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2EFE9"/>
+  <rect x="112" y="96" width="376" height="488" rx="4" fill="#C49A6C" filter="drop-shadow(0 24px 36px rgba(20,20,19,0.18))"/>
+  <rect x="128" y="112" width="344" height="456" fill="#FAF8F5"/>
+  <rect x="164" y="148" width="272" height="384" fill="#EFE4D6"/>
+  <!-- Jaipur Jharokha Arch -->
+  <path d="M210 532 L210 300 C210 245, 250 210, 300 210 C350 210, 390 245, 390 300 L390 532 Z" fill="#B45309"/>
+  <path d="M240 532 L240 320 C240 280, 266 254, 300 254 C334 254, 360 280, 360 320 L360 532 Z" fill="#FAF8F5"/>
+  <circle cx="300" cy="340" r="34" fill="#141413"/>
+  <rect x="240" y="438" width="120" height="94" fill="#2C2B29" fill-opacity="0.15"/>
+  <text x="300" y="644" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5C5A55">JAIPUR ARCH • WHITE OAK</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2EFE9"/>
+  <!-- Marble Plinth -->
+  <rect x="176" y="492" width="248" height="44" rx="4" fill="#E6E0D4" stroke="#D1C7B7" stroke-width="2" filter="drop-shadow(0 16px 24px rgba(20,20,19,0.14))"/>
+  <!-- Brass Stand -->
+  <rect x="190" y="138" width="220" height="354" rx="4" fill="#B45309"/>
+  <rect x="200" y="148" width="200" height="334" fill="#FAF8F5"/>
+  <rect x="220" y="168" width="160" height="294" fill="#FFFFFF" stroke="#E6E0D4"/>
+  <!-- Minimalist Sun & Hills -->
+  <circle cx="300" cy="252" r="34" fill="#F59E0B"/>
+  <path d="M220 420 Q270 350 320 390 T380 370 L380 462 L220 462 Z" fill="#141413"/>
+  <text x="300" y="620" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5C5A55">BRASS &amp; MARBLE DESK FRAME</text>
+</svg>

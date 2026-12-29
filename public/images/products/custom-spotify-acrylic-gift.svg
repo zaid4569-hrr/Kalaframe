@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2EFE9"/>
+  <!-- Wooden Base -->
+  <rect x="168" y="534" width="264" height="38" rx="6" fill="#8B5A2B" filter="drop-shadow(0 16px 24px rgba(20,20,19,0.2))"/>
+  <!-- Crystal Acrylic Plaque -->
+  <rect x="150" y="128" width="300" height="412" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#141413" stroke-opacity="0.16" stroke-width="2" filter="drop-shadow(0 18px 28px rgba(20,20,19,0.12))"/>
+  <!-- Photo Window -->
+  <rect x="182" y="160" width="236" height="236" rx="10" fill="#EFE8DC"/>
+  <circle cx="300" cy="242" r="40" fill="#B45309"/>
+  <path d="M210 396 C235 335, 365 335, 390 396 Z" fill="#141413"/>
+  <!-- Custom Song / Date Details -->
+  <text x="184" y="434" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#141413">Our Forever Song</text>
+  <text x="184" y="454" font-family="system-ui, sans-serif" font-size="12" fill="#5C5A55">Aarav &amp; Meera • 22.11.2025</text>
+  <!-- Waveform -->
+  <rect x="184" y="476" width="232" height="3" rx="1.5" fill="#141413" fill-opacity="0.15"/>
+  <rect x="184" y="476" width="142" height="3" rx="1.5" fill="#B45309"/>
+  <circle cx="326" cy="477.5" r="5" fill="#141413"/>
+  <circle cx="300" cy="508" r="14" fill="#141413"/>
+  <path d="M296 502 L307 508 L296 514 Z" fill="#FAF8F5"/>
+  <text x="300" y="644" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5C5A55">ACRYLIC MEMORY PLAQUE • TEAK BASE</text>
+</svg>

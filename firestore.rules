@@ -1,0 +1,44 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Real-time order status mirror (written exclusively by Admin SDK)
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow write: if false;
+    }
+
+    // Real-time inventory stock level mirror (written exclusively by Admin SDK)
+    match /inventory/{variantId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // FCM push notification device tokens
+    match /fcmTokens/{userId} {
+      allow read, write: if isOwner(userId)
+        && request.resource.data.keys().hasOnly(['token', 'platform', 'updatedAt']);
+    }
+
+    // Per-user in-app notifications
+    match /notifications/{userId}/items/{notificationId} {
+      allow read: if isOwner(userId);
+      allow update: if isOwner(userId)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow create, delete: if false;
+    }
+
+    // Deny everything else by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

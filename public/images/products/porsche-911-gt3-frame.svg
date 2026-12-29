@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="none">
+  <rect width="600" height="720" fill="#F2EFE9"/>
+  <rect x="112" y="96" width="376" height="488" rx="4" fill="#141413" filter="drop-shadow(0 24px 36px rgba(20,20,19,0.22))"/>
+  <rect x="128" y="112" width="344" height="456" fill="#FAF8F5"/>
+  <rect x="164" y="148" width="272" height="384" fill="#FFFFFF" stroke="#E6E0D4" stroke-width="2"/>
+  <text x="184" y="184" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#B45309">STUTTGART ARCHIVE</text>
+  <text x="184" y="210" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#141413">911 GT3 RS</text>
+  <line x1="184" y1="224" x2="416" y2="224" stroke="#141413" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Stylized GT3 Silhouette -->
+  <path d="M190 362 C210 340, 248 312, 292 310 C332 308, 366 322, 396 346 L414 348 L416 324 L424 324 L422 356 L408 366 L392 372 L206 372 L188 366 Z" fill="#141413"/>
+  <circle cx="240" cy="374" r="21" fill="#FAF8F5" stroke="#141413" stroke-width="6"/>
+  <circle cx="240" cy="374" r="8" fill="#B45309"/>
+  <circle cx="366" cy="374" r="21" fill="#FAF8F5" stroke="#141413" stroke-width="6"/>
+  <circle cx="366" cy="374" r="8" fill="#B45309"/>
+  <path d="M254 322 C282 314, 326 314, 352 332 L254 334 Z" fill="#FAF8F5"/>
+  <!-- Spec Grid -->
+  <line x1="184" y1="432" x2="416" y2="432" stroke="#141413" stroke-opacity="0.15"/>
+  <text x="184" y="454" font-family="monospace" font-size="10" fill="#5C5A55">ENGINE: 4.0L FLAT-6</text>
+  <text x="184" y="472" font-family="monospace" font-size="10" fill="#5C5A55">POWER:  518 HP @ 8500 RPM</text>
+  <text x="184" y="490" font-family="monospace" font-size="10" fill="#5C5A55">0-100:  3.2 SECONDS</text>
+  <rect x="184" y="504" width="44" height="6" fill="#B45309"/>
+  <text x="300" y="644" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#5C5A55">MATTE CHARCOAL TEAK • 12×18 IN</text>
+</svg>
